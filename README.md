@@ -38,6 +38,11 @@ Antes de programar trabajé seis años como psicólogo y técnico de empleo. Por
 - El mismo caso como flujo de n8n importable y como script de Python sin dependencias
 - Tests de la normalización y de la deduplicación; limitaciones documentadas
 
+#### 📬 [Buzón de Obsidian desde Telegram](https://github.com/jorge-fuentes-94/buzon-telegram)
+**Cloudflare Workers | KV | Telegram Bot API | Python**
+- Bot de Telegram que guarda notas rápidas en Cloudflare KV; un script del PC las vuelca en Obsidian al iniciar sesión
+- Webhook con token secreto, solo acepta a un usuario, sin duplicados si Telegram reintenta y borrado solo tras escribir en local
+
 #### 🧭 [TTRPG Sheet Converter](https://github.com/jorge-fuentes-94/ttrpg-sheet-converter)
 **Python | OpenCV**
 - Endereza fotos y escaneos de fichas de rol comparándolas con la ficha original: puntos clave ORB, emparejado y homografía con RANSAC
